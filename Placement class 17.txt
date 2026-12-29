@@ -1,0 +1,87 @@
+1.Shift operator
+
+class Main{
+    public static void main(String[] args){
+        byte a=64;
+        byte b;
+        int i;
+        System.out.println("Original value : "+a);
+        i=a>>2;
+        b=(byte)(i>>2);
+        System.out.println("i:"+i);
+        System.out.println("b:"+b);
+        i=a<<2;
+        System.out.println("i:"+i);
+    }
+}
+
+2.Reverse an array using 2 variable - 2 pointers
+
+class Main{
+    public static void main(String[] args){
+        int arr[]={1,2,3,4,5,6};
+        int left=0,right=arr.length-1;
+        while(left<right){
+           
+            System.out.println("Left : "+left+",Right : "+right);
+            arr[left]=arr[left]+arr[right];
+            arr[right]=arr[left]-arr[right];
+            arr[left]=arr[left]-arr[right];
+            left++;
+            right--;
+        }for(int i:arr) 
+           System.out.print(i+" ");
+    }
+    
+}
+
+3.Reversing the left of mid and right of mid
+
+class Main{
+    public static void main(String[] args){
+        int arr[]={1,2,3,4,5,6,7,8,9};
+        int left=0,right=(arr.length-2)/2;
+        int left1=(arr.length+1)/2,right1=arr.length-1;
+        while(left<right){
+           
+            System.out.println("Left : "+left+",Right : "+right);
+            arr[left]=arr[left]+arr[right];
+            arr[right]=arr[left]-arr[right];
+            arr[left]=arr[left]-arr[right];
+            left++;
+            right--;
+        }
+         while(left1<right1){
+           
+            System.out.println("Left : "+left+",Right : "+right);
+            arr[left1]=arr[left1]+arr[right1];
+            arr[right1]=arr[left1]-arr[right1];
+            arr[left1]=arr[left1]-arr[right1];
+            left1++;
+            right1--;
+        }for(int i:arr) 
+           System.out.print(i+" ");
+    }
+    
+}
+
+4.Linear search
+
+public class Main{
+    public static void main(String[] args){
+        int arr[]={1,2,3,4,5,6,7,8};
+        int key=6,flag=0;
+        for(int i=0;i<arr.length;i++){
+            if(arr[i]==key){
+                flag=1;
+                break;
+            }else{
+                flag=0;
+            }}if(flag==1){
+                System.out.println("Element found");
+            }else{
+                System.out.println("Element not found");
+            }
+        
+    }
+}
